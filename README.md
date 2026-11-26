@@ -97,7 +97,7 @@ automated-data-validation/
 ### Step 1: Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Alinps/automated-data-validation
 ```
 
 Navigate into the project directory:
