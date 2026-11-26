@@ -1,0 +1,17 @@
+
+Name,Email,Phone,Age,Department
+John Smith,john@example.com,+919876543210,25,IT
+Alice Johnson,alice@example.com,+919876543211,30,HR
+Robert Brown,robert@example.com,+919876543212,45,Finance
+Mary Wilson,mary@example.com,+919876543213,28,Sales
+David Miller,david@example.com,+919876543214,35,IT
+Emma Davis,invalid-email,+919876543215,26,HR
+James Taylor,james@example.com,12345,32,Finance
+Olivia Martin,olivia@example.com,+919876543217,15,IT
+William Anderson,william@example.com,+919876543218,65,Sales
+Sophia Thomas,sophia@example.com,+919876543219,29,Marketing
+Michael Jackson,,+919876543220,40,HR
+Daniel White,daniel@example.com,+919876543221,,Finance
+Isabella Harris,isabella@example.com,+919876543222,27,
+Ethan Clark,ethan@example.com,+919876543210,33,IT
+John Smith,john@example.com,+919876543223,25,IT
